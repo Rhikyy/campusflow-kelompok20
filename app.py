@@ -1,3 +1,4 @@
+# baris ini untuk mengimport semua library yang dibutuhkan
 import base64
 import html
 import math
