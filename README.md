@@ -88,10 +88,10 @@ Inheritance merupakan nilai tambah. Rekursif tidak digunakan karena alur pengelo
 | Hapus tugas | Pilih tugas lalu hapus | Tugas tidak lagi ada di daftar |
 
 ## Pembagian tugas kelompok (contoh 4 orang)
-- Anggota 1 — Analisis masalah, kebutuhan pengguna, proposal, flowchart/pseudocode.
-- Anggota 2 — Model `Task`, inheritance, validasi dan fungsi logika di `logika.py`.
-- Anggota 3 — Antarmuka Streamlit dan integrasi di `app.py`.
-- Anggota 4 — Pengujian, README, GitHub, deploy, dan slide presentasi.
+- Raga Sambang Kumara — Analisis masalah, kebutuhan pengguna, proposal, flowchart/pseudocode.
+- Naufal Henry Putra — Model `Task`, inheritance, validasi dan fungsi logika di `logika.py`.
+- Habibi Mudzakir — Antarmuka Streamlit dan integrasi di `app.py`.
+- Rhiky Setiawan — Pengujian, README, GitHub, deploy, dan slide presentasi.
 
 Setiap anggota tetap harus menulis minimal satu fungsi atau class dan memahami seluruh aplikasi. Sesuaikan pembagian ini dengan kontribusi nyata kelompok.
 
